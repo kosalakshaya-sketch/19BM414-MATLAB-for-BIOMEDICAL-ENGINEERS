@@ -12,7 +12,7 @@
     physical CT values.
 
 ## PROCESSING FLOWCHART
-<img width="1900" height="532" alt="image" src="https://github.com/user-attachments/assets/dba463ce-3ea8-4dfb-b266-8287cb4c80ac" />
+<img width="1032" height="302" alt="Screenshot 2026-11-29 191947" src="https://github.com/user-attachments/assets/2f7e7e09-108c-40dd-ba29-7756ea9fe393" />
 
 ## PROCEDURE
     1. Read DICOM metadata.
