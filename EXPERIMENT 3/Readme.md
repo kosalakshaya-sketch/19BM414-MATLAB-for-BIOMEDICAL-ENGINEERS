@@ -15,7 +15,7 @@ neighbouring pixels whose intensity is sufficiently similar. The two methods ill
 approaches to image segmentation.
 
 ## PROCESSING FLOWCHART:
-<img width="1900" height="532" alt="image" src="https://github.com/user-attachments/assets/0ee62663-62df-40a9-aed6-b38228de6d66" />
+<img width="1092" height="316" alt="Screenshot 2026-11-29 191833" src="https://github.com/user-attachments/assets/0c515a8e-7141-4360-b5e8-6760b5ad6acc" />
 
 ## PROCEDURE:
 1. Read the image.
