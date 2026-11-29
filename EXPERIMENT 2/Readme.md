@@ -16,7 +16,7 @@ into delta, theta, alpha, beta and gamma teaching bands, and numerical integrati
 estimates the power in each band.
 
 ## PROCESSSING FLOWCHART:
-<img width="1900" height="532" alt="image" src="https://github.com/user-attachments/assets/16bdd7dd-101d-4110-abe7-ed801b579f63" />
+<img width="1092" height="332" alt="Screenshot 2026-11-29 191235" src="https://github.com/user-attachments/assets/c38cc8a4-8ac1-4b28-9710-ae56c1dfed5d" />
 
 ## PROCEDURE:
 1.  Load the EEG channel.
